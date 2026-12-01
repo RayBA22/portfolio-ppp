@@ -86,3 +86,8 @@ body.neo{--wash:#ffed9f;--accent:#624500}body.wall{--wash:#d8edcd;--accent:#2456
 @media(max-width:900px){.mast{align-items:flex-start;flex-direction:column;gap:.5rem;padding:.8rem 0}.navlink{padding:.35rem .65rem}.cards{grid-template-columns:repeat(2,1fr)}.project-layout{gap:3%}}
 @media(max-width:680px){.wrap{width:calc(100% - 2rem)}.mast{gap:.65rem}nav{column-gap:0}.navlink{font-size:.88rem;padding:.4rem .55rem}.hero,.split,.project-layout{grid-template-columns:1fr}.hero{gap:1.65rem;padding:2.4rem 0}.portrait-frame{width:min(64%,235px);justify-self:start;margin-left:.1rem}.role-title span{margin-left:0;padding-left:0;border-left:0;display:block;margin-top:.18rem}.cards{gap:1.1rem .7rem}.card strong{font-size:1.08rem}.sectionhead,.split{gap:1.2rem}.project-layout{gap:1.6rem}.figureframe{min-height:155px}.figureframe img{max-height:270px}.chapter-nav{align-items:flex-start}.actions{margin-top:1.25rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:680px){
+  .mast nav{position:relative}
+  .mast .project-menu{position:static}
+  .mast .menu-list{left:0;right:auto;z-index:4}
+}
