@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#17243a"><title>Classification de vêtements · Rayen Ben Ammar</title><link rel="stylesheet" href="style.css"><script defer src="gallery.js"></script></head>
+<body class="fashion-mnist"><a class="skip" href="#contenu">Aller au contenu</a>
+<header><div class="wrap mast">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true">rb.</span>Rayen Ben Ammar</a>
+  <nav aria-label="Navigation principale">
+    <a class="navlink" href="index.html">Présentation</a>
+    <a class="navlink" href="neoledge.html">Stage NeoLedge</a>
+    <details class="project-menu"><summary class="navlink">Réalisations</summary><div class="menu-list">
+      <a href="mygros.html">MYGROS International</a>
+      <a href="vote-cloud.html">Application de vote</a>
+      <a href="fashion-mnist.html" aria-current="page">Classification de vêtements</a>
+      <a href="wallchess.html">WallChess</a>
+      <a href="depth-delve.html">Depth Delve</a>
+      <a href="internship-manager.html">Internship Manager</a>
+    </div></details>
+  </nav></div></header>
+<main id="contenu" class="wrap">
+<section class="chapter"><p class="eyebrow">Projet académique · Vision par ordinateur</p><h1>Classer des vêtements avec PyTorch</h1><p class="intro">Comment la manière de représenter une image influence-t-elle une tâche de classification ? Sur Fashion-MNIST, j’ai entraîné et comparé un perceptron multicouche et un réseau convolutif.</p></section>
+<div class="project-layout"><div><figure class="project-art"><img src="assets/ill-vision.webp" alt="Des vêtements et accessoires traduits en motifs de pixels."><figcaption>Illustration générée pour le portfolio.</figcaption></figure><section class="explainer" data-gallery aria-label="Comparer les architectures"><h2>Comparer les architectures</h2><div class="switch" role="group" aria-label="Comparer les architectures"></div><div class="switchable" id="step-1" data-label="MLP"><p><strong>MLP.</strong> Le perceptron multicouche traite les pixels comme un vecteur. Des couches entièrement connectées apprennent à associer cette représentation à une catégorie.</p></div>
+<div class="switchable" id="step-2" data-label="CNN"><p><strong>CNN.</strong> Le réseau convolutif applique des filtres locaux à plusieurs endroits de l’image. Il peut ainsi exploiter des motifs spatiaux, par exemple un bord ou une courbe.</p></div></section></div>
+<article class="project-text"><h2>Une même tâche pour deux modèles</h2><p>Le problème consiste à attribuer une catégorie à une image de vêtement ou d’accessoire. Comparer les deux architectures sur la même tâche permet d’examiner l’effet de leur manière de traiter les pixels.</p>
+<h2>Ce que j’ai réalisé</h2><p>J’ai entraîné un MLP et un CNN en Python avec PyTorch et comparé les deux approches sur Fashion-MNIST. Ce projet me donne un exemple concret pour expliquer le choix d’une architecture sur des données visuelles.</p>
+<h2>Ce que je souhaite approfondir</h2><p>J’aimerais aller plus loin dans l’analyse des erreurs : repérer les catégories que les modèles confondent et examiner les images correspondantes avant de choisir une modification.</p></article></div><div class="chapter-nav"><a href="vote-cloud.html">Précédent · Application de vote</a><a class="button" href="index.html">Revenir à la présentation</a></div>
+</main><footer><div class="wrap foot"><span>Rayen Ben Ammar · Polytech Lyon</span><a href="https://www.linkedin.com/in/rayba">LinkedIn</a></div></footer></body></html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#17243a"><title>Application de vote · Rayen Ben Ammar</title><link rel="stylesheet" href="style.css"><script defer src="gallery.js"></script></head>
+<body class="vote-cloud"><a class="skip" href="#contenu">Aller au contenu</a>
+<header><div class="wrap mast">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true">rb.</span>Rayen Ben Ammar</a>
+  <nav aria-label="Navigation principale">
+    <a class="navlink" href="index.html">Présentation</a>
+    <a class="navlink" href="neoledge.html">Stage NeoLedge</a>
+    <details class="project-menu"><summary class="navlink">Réalisations</summary><div class="menu-list">
+      <a href="mygros.html">MYGROS International</a>
+      <a href="vote-cloud.html" aria-current="page">Application de vote</a>
+      <a href="fashion-mnist.html">Classification de vêtements</a>
+      <a href="wallchess.html">WallChess</a>
+      <a href="depth-delve.html">Depth Delve</a>
+      <a href="internship-manager.html">Internship Manager</a>
+    </div></details>
+  </nav></div></header>
+<main id="contenu" class="wrap">
+<section class="chapter"><p class="eyebrow">Projet académique · Cloud et DevOps</p><h1>Déployer une application de vote</h1><p class="intro">À partir d’une application fournie en Go, j’ai travaillé sur deux environnements : une machine virtuelle dans Azure et une version locale composée de cinq services.</p></section>
+<div class="project-layout"><div><figure class="project-art"><img src="assets/ill-cloud.webp" alt="Des jetons de vote circulent entre une urne et des modules de traitement."><figcaption>Illustration générée pour le portfolio.</figcaption></figure><section class="explainer" data-gallery aria-label="Suivre un vote"><h2>Suivre un vote</h2><div class="switch" role="group" aria-label="Suivre un vote"></div><div class="switchable" id="step-1" data-label="Entrée"><p><strong>Entrée.</strong> L’interface de vote enregistre un choix dans la file Valkey.</p></div>
+<div class="switchable" id="step-2" data-label="Traitement"><p><strong>Traitement.</strong> Le worker Go récupère le vote dans la file puis écrit le résultat dans PostgreSQL.</p></div>
+<div class="switchable" id="step-3" data-label="Résultat"><p><strong>Résultat.</strong> L’interface de restitution consulte les résultats conservés dans PostgreSQL.</p></div></section></div>
+<article class="project-text"><h2>Installer le service dans Azure</h2><p>J’ai déployé l’application et PostgreSQL sur une VM Debian. J’ai configuré l’accès SSH par clé et un rôle de base de données dédié à l’application.</p>
+<h2>Assembler cinq services</h2><p>Avec Docker Compose, j’ai relié l’interface de vote, Valkey, un worker Go, PostgreSQL et l’interface de résultat. Les volumes, la résolution des noms de services et les contrôles de santé font partie de la configuration.</p>
+<h2>Construire l’image du worker</h2><p>J’ai séparé compilation et exécution dans une construction en plusieurs étapes. L’image finale exécute le worker sous un utilisateur non privilégié.</p></article></div><div class="chapter-nav"><a href="mygros.html">Précédent · MYGROS International</a><a class="button" href="fashion-mnist.html">Continuer · Classification de vêtements</a></div>
+</main><footer><div class="wrap foot"><span>Rayen Ben Ammar · Polytech Lyon</span><a href="https://www.linkedin.com/in/rayba">LinkedIn</a></div></footer></body></html>
