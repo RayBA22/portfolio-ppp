@@ -16,11 +16,11 @@
     </div></details>
   </nav></div></header>
 <main id="contenu" class="wrap">
-<section class="chapter"><p class="eyebrow">Projet académique · Cloud et DevOps</p><h1>Déployer une application de vote</h1><p class="intro">À partir d’une application fournie en Go, j’ai travaillé sur deux environnements : une machine virtuelle dans Azure et une version locale composée de cinq services.</p></section>
-<div class="project-layout"><div><figure class="project-art"><img src="assets/ill-cloud.webp" alt="Des jetons de vote circulent entre une urne et des modules de traitement."></figure><section class="explainer" data-gallery aria-label="Suivre un vote"><h2>Suivre un vote</h2><div class="switch" role="group" aria-label="Suivre un vote"></div><div class="switchable" id="step-1" data-label="Entrée"><p><strong>Entrée.</strong> L’interface de vote enregistre un choix dans la file Valkey.</p></div>
-<div class="switchable" id="step-2" data-label="Traitement"><p><strong>Traitement.</strong> Le worker Go récupère le vote dans la file puis écrit le résultat dans PostgreSQL.</p></div>
-<div class="switchable" id="step-3" data-label="Résultat"><p><strong>Résultat.</strong> L’interface de restitution consulte les résultats conservés dans PostgreSQL.</p></div></section></div>
-<article class="project-text"><h2>Installer le service dans Azure</h2><p>J’ai déployé l’application et PostgreSQL sur une VM Debian. J’ai configuré l’accès SSH par clé et un rôle de base de données dédié à l’application.</p>
-<h2>Assembler cinq services</h2><p>Avec Docker Compose, j’ai relié l’interface de vote, Valkey, un worker Go, PostgreSQL et l’interface de résultat. Les volumes, la résolution des noms de services et les contrôles de santé font partie de la configuration.</p>
-<h2>Construire l’image du worker</h2><p>J’ai séparé compilation et exécution dans une construction en plusieurs étapes. L’image finale exécute le worker sous un utilisateur non privilégié.</p></article></div><div class="chapter-nav"><a href="mygros.html">Précédent · MYGROS International</a><a class="button" href="fashion-mnist.html">Continuer · Classification de vêtements</a></div>
+<section class="hero case-intro">
+  <div><p class="eyebrow">Projet académique</p>
+  <h1>Application de vote</h1>
+  <p class="intro">Cette application permet de voter et de consulter les résultats. À partir d’une application existante, j’ai pris en charge son déploiement dans le cloud. Ce projet m’a permis de découvrir ce qu’il faut préparer pour mettre un service en ligne.</p></div>
+  <figure class="project-art"><img src="assets/ill-cloud.webp" alt="Des jetons de vote circulent entre une urne et des modules de traitement."></figure>
+</section>
+<div class="chapter-nav"><a href="mygros.html">Précédent · MYGROS International</a><a class="button" href="fashion-mnist.html">Continuer · Classification de vêtements</a></div>
 </main><footer><div class="wrap foot"><span>Rayen Ben Ammar · Polytech Lyon</span><a href="https://www.linkedin.com/in/rayba">LinkedIn</a></div></footer></body></html>
