@@ -28,6 +28,15 @@
     <p class="case-detail"><strong>Mise en service de la boutique.</strong> J’ai déployé l’interface web, l’API et la base PostgreSQL dans trois conteneurs avec Docker Compose. J’ai configuré le stockage persistant pour conserver les données lorsque les conteneurs sont recréés et mis en place des sauvegardes externes.</p>
   </div>
   <figure class="sketch"><figcaption>Un catalogue, deux usages</figcaption><div class="fork"><div class="root-node"><svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 5c4-1 7 0 10 2 3-2 6-3 10-2v14c-4-1-7 0-10 2-3-2-6-3-10-2zM12 7v14"/></svg><strong>Catalogue produits</strong></div><div class="branch"><div><svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9h18l-2-5H5zM4 9v11h16V9M8 20v-6h5v6"/></svg><span><strong>Site e-commerce</strong><small>Passer commande</small></span></div><div><svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M10 19h4"/></svg><span><strong>Borne Android</strong><small>Découvrir en magasin</small></span></div></div></div></figure>
+  <div class="experience-notes">
+    <h2>Deux choix de conception</h2>
+    <details><summary>Comment représenter un produit vendu en plusieurs formats ?</summary>
+      <p>Dans la base de données, j’ai distingué le produit, son conditionnement et l’offre proposée par le magasin. Deux formats d’une même épice peuvent ainsi partager leur description tout en ayant chacun leur prix. Cette organisation prépare aussi l’ajout d’un autre point de vente.</p>
+    </details>
+    <details><summary>Qu’est-ce qui change selon la personne qui consulte le catalogue ?</summary>
+      <p>J’ai développé une interface publique, une interface pour les vendeurs et un espace d’administration. Les droits dépendent à la fois du rôle de la personne et du magasin auquel elle est rattachée. Pour l’assistant documentaire, cette distinction intervient dès la recherche : une réponse publique doit s’appuyer sur les documents publics, même si une note interne contient les mêmes mots-clés.</p>
+    </details>
+  </div>
 </section>
 <div class="chapter-nav"><a href="internship-manager.html">Précédent · Internship Manager</a><a class="button" href="vote-cloud.html">Continuer · Application de vote</a></div>
 </main><footer><div class="wrap foot"><span>Rayen Ben Ammar · Polytech Lyon</span><a href="https://www.linkedin.com/in/rayba">LinkedIn</a></div></footer></body></html>
