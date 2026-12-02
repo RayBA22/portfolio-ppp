@@ -1,23 +1,20 @@
-for (const gallery of document.querySelectorAll('[data-gallery]')) {
-  const panels = Array.from(gallery.querySelectorAll('.switchable'));
-  const controls = gallery.querySelector('.switch');
-  const buttons = panels.map((panel, index) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.textContent = panel.dataset.label;
-    button.setAttribute('aria-controls', panel.id);
-    button.addEventListener('click', () => show(index));
-    controls.append(button);
-    return button;
-  });
-  function show(selected) {
-    panels.forEach((panel, index) => {
-      panel.hidden = index !== selected;
-      buttons[index].setAttribute('aria-pressed', String(index === selected));
+const wallDemo = document.querySelector('[data-wall-demo]');
+if (wallDemo) {
+  const move = wallDemo.querySelector('.wall-move');
+  const squares = [...wallDemo.querySelectorAll('.square')];
+  const explanation = wallDemo.querySelector('.diagram-note');
+  move.hidden = false;
+  move.addEventListener('click', () => {
+    const position = squares[2].classList.contains('blocked') ? 4 : 2;
+    squares.forEach((square, i) => {
+      square.classList.toggle('blocked', i === position);
+      square.classList.toggle('reachable', i > 0 && i < position);
     });
-  }
-  show(0);
-  gallery.classList.add('enhanced');
+    const next = position === 4 ? 'c4' : 'e4';
+    move.textContent = 'Déplacer le mur en ' + next;
+    explanation.textContent = 'Mur en ' + squares[position].dataset.file +
+      '. Depuis a4, la tour peut avancer jusqu’en ' + squares[position - 1].dataset.file + ' sur cette rangée.';
+  });
 }
 
 const filters = document.querySelector('[data-filters]');
